@@ -2253,6 +2253,8 @@ See also [Are we game yet?](https://arewegameyet.rs)
 
 ### Language specification
 
+* [DtronicE/Rcompiler](https://github.com/DtronicE/Rcompiler) - Beginner-friendly custom programming language and interpreter written in Rust with a future focus on
+visual programming education.
 * [shnewto/bnf](https://github.com/shnewto/bnf) - A library for parsing Backus–Naur form context-free grammars.
 
 ### Licensing
